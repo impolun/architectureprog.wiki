@@ -1,7 +1,7 @@
 # Test1
 
 
-[Test2](https://github.com/impolun/architectureprog/wiki#Test2)
+[Test2](https://github.com/impolun/architectureprog/wiki#test2)
 ### Test3
 
 **Test4**
