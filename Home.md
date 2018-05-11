@@ -21,8 +21,10 @@
 
 
 
+# Test1
+[Перейти к Test2](https://github.com/impolun/architectureprog/wiki#test2)
 
-[Test2](https://github.com/impolun/architectureprog/wiki#test2)
+## Test2
 
 ### Test3
 
@@ -32,27 +34,11 @@ _Test5_
 
 `Test6`
 
-* Test7
+> Test7
 
-* Test8
-
-* Test9
-
-* Test10
-
-1. Test11
-
-2. Test12
-
-3. Test13
-
-> Test14
-
-Test15 
+Test8
 ***
 
 
-
-## Test2
 
 
