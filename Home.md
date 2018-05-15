@@ -113,7 +113,6 @@ _____
 
 
 
-
 # Test1
 [Перейти к Test2](https://github.com/impolun/architectureprog/wiki#test2)
 
