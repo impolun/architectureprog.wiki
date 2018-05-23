@@ -112,26 +112,3 @@ _____
 
 
 
-
-
-# Test1
-[Перейти к Test2](https://github.com/impolun/architectureprog/wiki#test2)
-
-## Test2
-
-### Test3
-
-**Test4**
-
-_Test5_
-
-`Test6`
-
-> Test7
-
-Test8
-***
-
-
-
-
